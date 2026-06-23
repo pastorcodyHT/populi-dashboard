@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/", "destination": "/public/index.html" },
+    { "source": "/api/campus", "destination": "/api/campus.js" }
+  ],
+  "functions": {
+    "api/data.js": { "maxDuration": 30 },
+    "api/track.js": { "maxDuration": 10 },
+    "api/indiana.js": { "maxDuration": 30 },
+    "api/campus.js": { "maxDuration": 30 }
+  }
+}
